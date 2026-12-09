@@ -585,6 +585,19 @@
 }
 
 @media (max-width: 767px) and (orientation: portrait) {
+  .about-content > p.about-text:not(.about-signoff) {
+    font-size: 0.8rem;
+    line-height: 1.6;
+  }
+
+  .mobile-skills .card-front {
+    font-size: 0.75rem;
+  }
+
+  .mobile-skills {
+    margin: 1rem 0 0.75rem;
+  }
+
   .experience-header {
     margin-bottom: 0.8rem;
   }
@@ -613,6 +626,11 @@
 }
 
 @media (max-width: 400px) and (orientation: portrait) {
+  .about-content > p.about-text:not(.about-signoff) {
+    font-size: 0.76rem;
+    line-height: 1.5;
+  }
+
   .experience-section .about-text {
     padding: 0.75rem 0.8rem;
     font-size: 0.76rem;
