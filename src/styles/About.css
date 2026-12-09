@@ -14,6 +14,53 @@
   to { opacity: 1; }
 }
 
+.typewriter-title {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.typewriter-reserve {
+  display: inline-block;
+  visibility: hidden;
+  white-space: nowrap;
+}
+
+.typewriter-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  white-space: nowrap;
+}
+
+.typewriter-caret {
+  display: inline-block;
+  height: 1em;
+  margin-left: 0.04ch;
+  border-left: 3px solid currentColor;
+  vertical-align: -0.06em;
+}
+
+@keyframes typewriter-caret-blink {
+  50% { opacity: 0; }
+}
+
+.typewriter-caret.is-blinking {
+  animation: typewriter-caret-blink 1.1s step-end 2;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .about-section {
   max-width: 380px;
   margin: 2.7rem auto;

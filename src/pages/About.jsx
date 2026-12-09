@@ -3,6 +3,8 @@ import "../styles/About.css";
 import profilePicDesktop from "../assets/images/polaroid.jpg";
 import profilePicMobile from "../assets/images/ProfilepicMobile.jpg";
 
+const ABOUT_TITLE = "A little about me";
+
 const SkillCard = ({ front, back }) => {
   const [flipped, setFlipped] = React.useState(false);
 
@@ -31,11 +33,56 @@ const SkillCard = ({ front, back }) => {
 };
 
 const About = () => {
+  const [typedAboutTitle, setTypedAboutTitle] = React.useState("");
+  const [showTypewriterCaret, setShowTypewriterCaret] = React.useState(true);
+  const [caretBlinking, setCaretBlinking] = React.useState(false);
+
+  React.useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setTypedAboutTitle(ABOUT_TITLE);
+      setShowTypewriterCaret(false);
+      return undefined;
+    }
+
+    let characterIndex = 0;
+    let typingTimeout;
+    let blinkTimeout;
+    const typeNextCharacter = () => {
+      characterIndex += 1;
+      setTypedAboutTitle(ABOUT_TITLE.slice(0, characterIndex));
+
+      if (characterIndex < ABOUT_TITLE.length) {
+        typingTimeout = window.setTimeout(typeNextCharacter, 150);
+        return;
+      }
+
+      setCaretBlinking(true);
+      blinkTimeout = window.setTimeout(() => setShowTypewriterCaret(false), 3800);
+    };
+    typingTimeout = window.setTimeout(typeNextCharacter, 1400);
+
+    return () => {
+      window.clearTimeout(typingTimeout);
+      window.clearTimeout(blinkTimeout);
+    };
+  }, []);
+
   return (
     <section className="about-section">
       <div className="about-content">
         <header>
-          <h2 className="about-title">A little about me</h2>
+          <h2 className="about-title about-title-animated">
+            <span className="typewriter-title" aria-hidden="true">
+              <span className="typewriter-reserve">{ABOUT_TITLE}</span>
+              <span className="typewriter-overlay">
+                <span className="typewriter-text">{typedAboutTitle}</span>
+                {showTypewriterCaret && (
+                  <span className={`typewriter-caret ${caretBlinking ? "is-blinking" : ""}`} />
+                )}
+              </span>
+            </span>
+            <span className="visually-hidden">{ABOUT_TITLE}</span>
+          </h2>
         </header>
 
         <div className="mobile-pic">
@@ -43,11 +90,13 @@ const About = () => {
         </div>
 
         <p className="about-text">
-          For me, great design is about understanding people. With experience in user research, wireframing and frontend development, 
+          For me, great design is about understanding people. 
+          With experience in user research, wireframing and frontend development, 
           I focus on creating intuitive and accessible digital solutions.
         </p>
         <p className="about-text">
-          My early interest in media, visual communication and web development allowed me to connect creativity with logic. That foundation still guides my thinking, keeping me genuinely curious about both form and function.
+          My early interest in media, visual communication and web development allowed me to connect creativity with logic. 
+          That foundation still guides my thinking, keeping me genuinely curious about both form and function.
         </p>
         <p className="about-text">
           As a UX/UI and Frontend graduate from Chas Academy, I focus on bridging the gap between design and code, ensuring visual layouts translate smoothly into working web applications.
