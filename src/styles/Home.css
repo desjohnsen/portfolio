@@ -302,6 +302,27 @@
       box-shadow: 0 5px 16px rgba(0, 0, 0, 0.035);
     }
 
+    .project-group.category-filtered .projects-wrapper {
+      flex-direction: column;
+      gap: 1.5rem;
+      overflow-x: visible;
+      overflow-y: visible;
+      padding-bottom: 0.75rem;
+      scroll-snap-type: none;
+      scroll-padding-inline: 0;
+    }
+
+    .project-group.category-filtered .project-card {
+      flex: 0 0 auto;
+      align-self: center;
+      scroll-snap-align: none;
+      scroll-snap-stop: normal;
+    }
+
+    .project-group.category-filtered .projects-carousel-controls {
+      display: none;
+    }
+
     .projects-carousel-controls {
       display: flex;
       justify-content: center;

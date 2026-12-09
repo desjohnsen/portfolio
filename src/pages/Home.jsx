@@ -140,7 +140,10 @@ const Home = ({ projectSectionRef, contactSectionRef }) => {
           </section>
         )}
         {visibleProjects.length > 0 && (
-          <section className="project-group" aria-label="Projects">
+          <section
+            className={`project-group${activeCategory === "All" ? " category-all" : " category-filtered"}`}
+            aria-label="Projects"
+          >
             <div className="categories">
               {categories.map((cat) => (
                 <button
