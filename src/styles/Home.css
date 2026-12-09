@@ -216,6 +216,12 @@
 
   }
 
+  @media (min-width: 601px) {
+    .internship-highlight + .project-group .categories {
+      margin-top: 5.5rem;
+    }
+  }
+
   @media (min-width: 1024px) {
     .projects-wrapper {
       gap: 2.2rem;
