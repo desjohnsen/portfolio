@@ -96,10 +96,10 @@ const About = () => {
         </p>
         <p className="about-text">
           My early interest in media, visual communication and web development allowed me to connect creativity with logic. 
-          That foundation still guides my thinking, keeping me genuinely curious about both form and function.
+          That foundation still guides my thinking, keeping me curious about form and function.
         </p>
         <p className="about-text">
-          As a UX/UI and Frontend graduate from Chas Academy, I focus on bridging the gap between design and code, ensuring visual layouts translate smoothly into working web applications.
+          Building on my UX/UI and Frontend degree from Chas Academy, I am now studying Digital Creative at Hyper Island, expanding my creative direction and concept skills while bridging design and code.
         </p>
         <p className="about-text">
           Deeply committed to accessibility and inclusive design, 
