@@ -95,8 +95,8 @@ const About = () => {
           I focus on creating intuitive and accessible digital solutions.
         </p>
         <p className="about-text">
-          My early interest in media, visual communication and web development allowed me to connect creativity with logic. 
-          That foundation still guides my thinking, keeping me curious about form and function.
+          My early interest in visual design and programming taught me to connect creativity with logic. 
+          That foundation still guides my thinking, keeping me genuinely curious about both form and function.
         </p>
         <p className="about-text">
           Building on my UX/UI and Frontend degree from Chas Academy, I am now studying Digital Creative at Hyper Island, expanding my creative direction and concept skills while bridging design and code.

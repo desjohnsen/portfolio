@@ -519,17 +519,54 @@
     gap: 0.05rem;
   }
 
+  .about-content > header:first-child {
+    order: 2;
+    align-self: stretch;
+    margin-top: 0.5rem;
+    margin-bottom: 0.3rem;
+    text-align: center;
+  }
+
+  .about-content > header:first-child .about-title {
+    text-align: center;
+  }
+
+  .about-content > .mobile-pic {
+    order: 1;
+  }
+
+  .about-content > p.about-text:not(.about-signoff) {
+    order: 3;
+  }
+
+  .about-content > .mobile-skills {
+    order: 4;
+  }
+
+  .about-content > .experience-header {
+    order: 5;
+  }
+
+  .about-content > .experience-section {
+    order: 6;
+  }
+
+  .about-content > .about-signoff {
+    order: 7;
+  }
+
   .about-title {
     margin: 0;
     font-size: 1.35rem;
     line-height: 1.2;
+    text-align: center;
   }
 
   .mobile-pic {
     align-self: center;
-    margin: 0.8rem 0 1.25rem;
+    margin: 0.7rem 0 0.55rem;
     padding: 0;
-    width: 142px;
+    width: 128px;
     box-sizing: border-box;
     background: transparent;
     border: 0;
@@ -543,7 +580,8 @@
     width: 100%;
     max-width: none;
     margin-top: 0;
-    border-radius: 0.15rem;
+    border-radius: 0;
+    box-shadow: none;
   }
 
   .about-text {
