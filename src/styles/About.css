@@ -408,12 +408,24 @@
     margin-top: 56px;
   }
 
+  .experience-header {
+    margin-top: 3.1rem;
+  }
+
   .skills-header .about-title {
     margin-bottom: 0.75rem;
   }
 }
 
 @media (min-width: 768px) and (max-width: 1023px) and (min-height: 501px) {
+  .about-section {
+    padding-bottom: 2.5rem;
+  }
+
+  .about-content .experience-header {
+    margin-top: 0.75rem;
+  }
+
   .about-image-wrapper > .about-image {
     width: 100%;
     max-width: 220px;
@@ -475,7 +487,7 @@
   }
 }
 
-@media (min-width: 768px) and (max-width: 1024px) and (min-height: 501px) {
+@media (min-width: 768px) and (max-width: 1023px) and (min-height: 501px) {
   .about-image-wrapper .skills-header {
     transform: translateX(20px);
   }
@@ -487,6 +499,10 @@
 }
 
 @media (min-width: 1024px) and (max-width: 1024px) and (min-height: 501px) {
+  .about-image-wrapper .skills-header .about-title {
+    margin-left: 2.1rem;
+  }
+
   .about-image-wrapper .skills-grid {
     width: 90%;
     max-width: 256.5px;
